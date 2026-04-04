@@ -1,0 +1,2695 @@
+{
+  "shop_name": "Bloom & Glam Events Decor",
+  "year": 2025,
+  "products": [
+    {
+      "id": "P01",
+      "name": "Balloon Arch Kit",
+      "category": "Balloons",
+      "cost": 18.0,
+      "price": 45.0
+    },
+    {
+      "id": "P02",
+      "name": "Foil Number Balloons",
+      "category": "Balloons",
+      "cost": 4.5,
+      "price": 12.0
+    },
+    {
+      "id": "P03",
+      "name": "LED Fairy Light String",
+      "category": "Lighting",
+      "cost": 8.0,
+      "price": 22.0
+    },
+    {
+      "id": "P04",
+      "name": "Neon Sign Rental (custom)",
+      "category": "Lighting",
+      "cost": 25.0,
+      "price": 80.0
+    },
+    {
+      "id": "P05",
+      "name": "Flower Wall Panel",
+      "category": "Florals",
+      "cost": 35.0,
+      "price": 95.0
+    },
+    {
+      "id": "P06",
+      "name": "Centerpiece Arrangement",
+      "category": "Florals",
+      "cost": 22.0,
+      "price": 60.0
+    },
+    {
+      "id": "P07",
+      "name": "Table Runner (satin)",
+      "category": "Linens",
+      "cost": 3.5,
+      "price": 9.0
+    },
+    {
+      "id": "P08",
+      "name": "Chair Sash Set (10 pcs)",
+      "category": "Linens",
+      "cost": 6.0,
+      "price": 15.0
+    },
+    {
+      "id": "P09",
+      "name": "Photo Booth Backdrop",
+      "category": "Backdrops",
+      "cost": 20.0,
+      "price": 55.0
+    },
+    {
+      "id": "P10",
+      "name": "Sequin Backdrop Panel",
+      "category": "Backdrops",
+      "cost": 28.0,
+      "price": 70.0
+    },
+    {
+      "id": "P11",
+      "name": "Candle Holder Set",
+      "category": "Accessories",
+      "cost": 5.0,
+      "price": 14.0
+    },
+    {
+      "id": "P12",
+      "name": "Confetti Cannon",
+      "category": "Accessories",
+      "cost": 7.0,
+      "price": 18.0
+    },
+    {
+      "id": "P13",
+      "name": "Marquee Letter Rental",
+      "category": "Signage",
+      "cost": 15.0,
+      "price": 40.0
+    },
+    {
+      "id": "P14",
+      "name": "Welcome Sign Board",
+      "category": "Signage",
+      "cost": 10.0,
+      "price": 28.0
+    },
+    {
+      "id": "P15",
+      "name": "Full Event Setup Service",
+      "category": "Services",
+      "cost": 80.0,
+      "price": 250.0
+    }
+  ],
+  "monthly_summary": [
+    {
+      "month": "January",
+      "month_num": 1,
+      "total_revenue": 14532.0,
+      "total_cogs": 5331.0,
+      "gross_profit": 9201.0,
+      "fixed_overhead": 2200,
+      "variable_overhead": 871.92,
+      "total_overhead": 3071.92,
+      "net_profit": 6129.08,
+      "net_margin_pct": 42.2,
+      "is_profitable": true,
+      "top_products": [
+        {
+          "name": "Full Event Setup Service",
+          "revenue": 1750.0,
+          "units": 7
+        },
+        {
+          "name": "Centerpiece Arrangement",
+          "revenue": 1620.0,
+          "units": 27
+        },
+        {
+          "name": "Flower Wall Panel",
+          "revenue": 1520.0,
+          "units": 16
+        }
+      ],
+      "product_sales": [
+        {
+          "product_id": "P01",
+          "product_name": "Balloon Arch Kit",
+          "category": "Balloons",
+          "units_sold": 31,
+          "unit_price": 45.0,
+          "revenue": 1395.0,
+          "cogs": 558.0,
+          "gross_profit": 837.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P02",
+          "product_name": "Foil Number Balloons",
+          "category": "Balloons",
+          "units_sold": 51,
+          "unit_price": 12.0,
+          "revenue": 612.0,
+          "cogs": 229.5,
+          "gross_profit": 382.5,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P03",
+          "product_name": "LED Fairy Light String",
+          "category": "Lighting",
+          "units_sold": 41,
+          "unit_price": 22.0,
+          "revenue": 902.0,
+          "cogs": 328.0,
+          "gross_profit": 574.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P04",
+          "product_name": "Neon Sign Rental (custom)",
+          "category": "Lighting",
+          "units_sold": 10,
+          "unit_price": 80.0,
+          "revenue": 800.0,
+          "cogs": 250.0,
+          "gross_profit": 550.0,
+          "gp_margin_pct": 68.8
+        },
+        {
+          "product_id": "P05",
+          "product_name": "Flower Wall Panel",
+          "category": "Florals",
+          "units_sold": 16,
+          "unit_price": 95.0,
+          "revenue": 1520.0,
+          "cogs": 560.0,
+          "gross_profit": 960.0,
+          "gp_margin_pct": 63.2
+        },
+        {
+          "product_id": "P06",
+          "product_name": "Centerpiece Arrangement",
+          "category": "Florals",
+          "units_sold": 27,
+          "unit_price": 60.0,
+          "revenue": 1620.0,
+          "cogs": 594.0,
+          "gross_profit": 1026.0,
+          "gp_margin_pct": 63.3
+        },
+        {
+          "product_id": "P07",
+          "product_name": "Table Runner (satin)",
+          "category": "Linens",
+          "units_sold": 75,
+          "unit_price": 9.0,
+          "revenue": 675.0,
+          "cogs": 262.5,
+          "gross_profit": 412.5,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P08",
+          "product_name": "Chair Sash Set (10 pcs)",
+          "category": "Linens",
+          "units_sold": 45,
+          "unit_price": 15.0,
+          "revenue": 675.0,
+          "cogs": 270.0,
+          "gross_profit": 405.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P09",
+          "product_name": "Photo Booth Backdrop",
+          "category": "Backdrops",
+          "units_sold": 21,
+          "unit_price": 55.0,
+          "revenue": 1155.0,
+          "cogs": 420.0,
+          "gross_profit": 735.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P10",
+          "product_name": "Sequin Backdrop Panel",
+          "category": "Backdrops",
+          "units_sold": 16,
+          "unit_price": 70.0,
+          "revenue": 1120.0,
+          "cogs": 448.0,
+          "gross_profit": 672.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P11",
+          "product_name": "Candle Holder Set",
+          "category": "Accessories",
+          "units_sold": 37,
+          "unit_price": 14.0,
+          "revenue": 518.0,
+          "cogs": 185.0,
+          "gross_profit": 333.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P12",
+          "product_name": "Confetti Cannon",
+          "category": "Accessories",
+          "units_sold": 33,
+          "unit_price": 18.0,
+          "revenue": 594.0,
+          "cogs": 231.0,
+          "gross_profit": 363.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P13",
+          "product_name": "Marquee Letter Rental",
+          "category": "Signage",
+          "units_sold": 11,
+          "unit_price": 40.0,
+          "revenue": 440.0,
+          "cogs": 165.0,
+          "gross_profit": 275.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P14",
+          "product_name": "Welcome Sign Board",
+          "category": "Signage",
+          "units_sold": 27,
+          "unit_price": 28.0,
+          "revenue": 756.0,
+          "cogs": 270.0,
+          "gross_profit": 486.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P15",
+          "product_name": "Full Event Setup Service",
+          "category": "Services",
+          "units_sold": 7,
+          "unit_price": 250.0,
+          "revenue": 1750.0,
+          "cogs": 560.0,
+          "gross_profit": 1190.0,
+          "gp_margin_pct": 68.0
+        }
+      ]
+    },
+    {
+      "month": "February",
+      "month_num": 2,
+      "total_revenue": 26239.0,
+      "total_cogs": 9613.0,
+      "gross_profit": 16626.0,
+      "fixed_overhead": 2200,
+      "variable_overhead": 1574.34,
+      "total_overhead": 3774.34,
+      "net_profit": 12851.66,
+      "net_margin_pct": 49.0,
+      "is_profitable": true,
+      "top_products": [
+        {
+          "name": "Full Event Setup Service",
+          "revenue": 3250.0,
+          "units": 13
+        },
+        {
+          "name": "Centerpiece Arrangement",
+          "revenue": 2940.0,
+          "units": 49
+        },
+        {
+          "name": "Sequin Backdrop Panel",
+          "revenue": 2520.0,
+          "units": 36
+        }
+      ],
+      "product_sales": [
+        {
+          "product_id": "P01",
+          "product_name": "Balloon Arch Kit",
+          "category": "Balloons",
+          "units_sold": 52,
+          "unit_price": 45.0,
+          "revenue": 2340.0,
+          "cogs": 936.0,
+          "gross_profit": 1404.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P02",
+          "product_name": "Foil Number Balloons",
+          "category": "Balloons",
+          "units_sold": 95,
+          "unit_price": 12.0,
+          "revenue": 1140.0,
+          "cogs": 427.5,
+          "gross_profit": 712.5,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P03",
+          "product_name": "LED Fairy Light String",
+          "category": "Lighting",
+          "units_sold": 80,
+          "unit_price": 22.0,
+          "revenue": 1760.0,
+          "cogs": 640.0,
+          "gross_profit": 1120.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P04",
+          "product_name": "Neon Sign Rental (custom)",
+          "category": "Lighting",
+          "units_sold": 21,
+          "unit_price": 80.0,
+          "revenue": 1680.0,
+          "cogs": 525.0,
+          "gross_profit": 1155.0,
+          "gp_margin_pct": 68.8
+        },
+        {
+          "product_id": "P05",
+          "product_name": "Flower Wall Panel",
+          "category": "Florals",
+          "units_sold": 22,
+          "unit_price": 95.0,
+          "revenue": 2090.0,
+          "cogs": 770.0,
+          "gross_profit": 1320.0,
+          "gp_margin_pct": 63.2
+        },
+        {
+          "product_id": "P06",
+          "product_name": "Centerpiece Arrangement",
+          "category": "Florals",
+          "units_sold": 49,
+          "unit_price": 60.0,
+          "revenue": 2940.0,
+          "cogs": 1078.0,
+          "gross_profit": 1862.0,
+          "gp_margin_pct": 63.3
+        },
+        {
+          "product_id": "P07",
+          "product_name": "Table Runner (satin)",
+          "category": "Linens",
+          "units_sold": 123,
+          "unit_price": 9.0,
+          "revenue": 1107.0,
+          "cogs": 430.5,
+          "gross_profit": 676.5,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P08",
+          "product_name": "Chair Sash Set (10 pcs)",
+          "category": "Linens",
+          "units_sold": 86,
+          "unit_price": 15.0,
+          "revenue": 1290.0,
+          "cogs": 516.0,
+          "gross_profit": 774.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P09",
+          "product_name": "Photo Booth Backdrop",
+          "category": "Backdrops",
+          "units_sold": 34,
+          "unit_price": 55.0,
+          "revenue": 1870.0,
+          "cogs": 680.0,
+          "gross_profit": 1190.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P10",
+          "product_name": "Sequin Backdrop Panel",
+          "category": "Backdrops",
+          "units_sold": 36,
+          "unit_price": 70.0,
+          "revenue": 2520.0,
+          "cogs": 1008.0,
+          "gross_profit": 1512.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P11",
+          "product_name": "Candle Holder Set",
+          "category": "Accessories",
+          "units_sold": 67,
+          "unit_price": 14.0,
+          "revenue": 938.0,
+          "cogs": 335.0,
+          "gross_profit": 603.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P12",
+          "product_name": "Confetti Cannon",
+          "category": "Accessories",
+          "units_sold": 51,
+          "unit_price": 18.0,
+          "revenue": 918.0,
+          "cogs": 357.0,
+          "gross_profit": 561.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P13",
+          "product_name": "Marquee Letter Rental",
+          "category": "Signage",
+          "units_sold": 20,
+          "unit_price": 40.0,
+          "revenue": 800.0,
+          "cogs": 300.0,
+          "gross_profit": 500.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P14",
+          "product_name": "Welcome Sign Board",
+          "category": "Signage",
+          "units_sold": 57,
+          "unit_price": 28.0,
+          "revenue": 1596.0,
+          "cogs": 570.0,
+          "gross_profit": 1026.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P15",
+          "product_name": "Full Event Setup Service",
+          "category": "Services",
+          "units_sold": 13,
+          "unit_price": 250.0,
+          "revenue": 3250.0,
+          "cogs": 1040.0,
+          "gross_profit": 2210.0,
+          "gp_margin_pct": 68.0
+        }
+      ]
+    },
+    {
+      "month": "March",
+      "month_num": 3,
+      "total_revenue": 15977.0,
+      "total_cogs": 5878.5,
+      "gross_profit": 10098.5,
+      "fixed_overhead": 2200,
+      "variable_overhead": 958.62,
+      "total_overhead": 3158.62,
+      "net_profit": 6939.88,
+      "net_margin_pct": 43.4,
+      "is_profitable": true,
+      "top_products": [
+        {
+          "name": "Centerpiece Arrangement",
+          "revenue": 1680.0,
+          "units": 28
+        },
+        {
+          "name": "Balloon Arch Kit",
+          "revenue": 1530.0,
+          "units": 34
+        },
+        {
+          "name": "Full Event Setup Service",
+          "revenue": 1500.0,
+          "units": 6
+        }
+      ],
+      "product_sales": [
+        {
+          "product_id": "P01",
+          "product_name": "Balloon Arch Kit",
+          "category": "Balloons",
+          "units_sold": 34,
+          "unit_price": 45.0,
+          "revenue": 1530.0,
+          "cogs": 612.0,
+          "gross_profit": 918.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P02",
+          "product_name": "Foil Number Balloons",
+          "category": "Balloons",
+          "units_sold": 68,
+          "unit_price": 12.0,
+          "revenue": 816.0,
+          "cogs": 306.0,
+          "gross_profit": 510.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P03",
+          "product_name": "LED Fairy Light String",
+          "category": "Lighting",
+          "units_sold": 48,
+          "unit_price": 22.0,
+          "revenue": 1056.0,
+          "cogs": 384.0,
+          "gross_profit": 672.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P04",
+          "product_name": "Neon Sign Rental (custom)",
+          "category": "Lighting",
+          "units_sold": 13,
+          "unit_price": 80.0,
+          "revenue": 1040.0,
+          "cogs": 325.0,
+          "gross_profit": 715.0,
+          "gp_margin_pct": 68.8
+        },
+        {
+          "product_id": "P05",
+          "product_name": "Flower Wall Panel",
+          "category": "Florals",
+          "units_sold": 15,
+          "unit_price": 95.0,
+          "revenue": 1425.0,
+          "cogs": 525.0,
+          "gross_profit": 900.0,
+          "gp_margin_pct": 63.2
+        },
+        {
+          "product_id": "P06",
+          "product_name": "Centerpiece Arrangement",
+          "category": "Florals",
+          "units_sold": 28,
+          "unit_price": 60.0,
+          "revenue": 1680.0,
+          "cogs": 616.0,
+          "gross_profit": 1064.0,
+          "gp_margin_pct": 63.3
+        },
+        {
+          "product_id": "P07",
+          "product_name": "Table Runner (satin)",
+          "category": "Linens",
+          "units_sold": 79,
+          "unit_price": 9.0,
+          "revenue": 711.0,
+          "cogs": 276.5,
+          "gross_profit": 434.5,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P08",
+          "product_name": "Chair Sash Set (10 pcs)",
+          "category": "Linens",
+          "units_sold": 57,
+          "unit_price": 15.0,
+          "revenue": 855.0,
+          "cogs": 342.0,
+          "gross_profit": 513.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P09",
+          "product_name": "Photo Booth Backdrop",
+          "category": "Backdrops",
+          "units_sold": 26,
+          "unit_price": 55.0,
+          "revenue": 1430.0,
+          "cogs": 520.0,
+          "gross_profit": 910.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P10",
+          "product_name": "Sequin Backdrop Panel",
+          "category": "Backdrops",
+          "units_sold": 20,
+          "unit_price": 70.0,
+          "revenue": 1400.0,
+          "cogs": 560.0,
+          "gross_profit": 840.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P11",
+          "product_name": "Candle Holder Set",
+          "category": "Accessories",
+          "units_sold": 46,
+          "unit_price": 14.0,
+          "revenue": 644.0,
+          "cogs": 230.0,
+          "gross_profit": 414.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P12",
+          "product_name": "Confetti Cannon",
+          "category": "Accessories",
+          "units_sold": 31,
+          "unit_price": 18.0,
+          "revenue": 558.0,
+          "cogs": 217.0,
+          "gross_profit": 341.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P13",
+          "product_name": "Marquee Letter Rental",
+          "category": "Signage",
+          "units_sold": 13,
+          "unit_price": 40.0,
+          "revenue": 520.0,
+          "cogs": 195.0,
+          "gross_profit": 325.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P14",
+          "product_name": "Welcome Sign Board",
+          "category": "Signage",
+          "units_sold": 29,
+          "unit_price": 28.0,
+          "revenue": 812.0,
+          "cogs": 290.0,
+          "gross_profit": 522.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P15",
+          "product_name": "Full Event Setup Service",
+          "category": "Services",
+          "units_sold": 6,
+          "unit_price": 250.0,
+          "revenue": 1500.0,
+          "cogs": 480.0,
+          "gross_profit": 1020.0,
+          "gp_margin_pct": 68.0
+        }
+      ]
+    },
+    {
+      "month": "April",
+      "month_num": 4,
+      "total_revenue": 16667.0,
+      "total_cogs": 6106.0,
+      "gross_profit": 10561.0,
+      "fixed_overhead": 2200,
+      "variable_overhead": 1000.02,
+      "total_overhead": 3200.02,
+      "net_profit": 7360.98,
+      "net_margin_pct": 44.2,
+      "is_profitable": true,
+      "top_products": [
+        {
+          "name": "Full Event Setup Service",
+          "revenue": 2000.0,
+          "units": 8
+        },
+        {
+          "name": "Centerpiece Arrangement",
+          "revenue": 1680.0,
+          "units": 28
+        },
+        {
+          "name": "Photo Booth Backdrop",
+          "revenue": 1540.0,
+          "units": 28
+        }
+      ],
+      "product_sales": [
+        {
+          "product_id": "P01",
+          "product_name": "Balloon Arch Kit",
+          "category": "Balloons",
+          "units_sold": 31,
+          "unit_price": 45.0,
+          "revenue": 1395.0,
+          "cogs": 558.0,
+          "gross_profit": 837.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P02",
+          "product_name": "Foil Number Balloons",
+          "category": "Balloons",
+          "units_sold": 59,
+          "unit_price": 12.0,
+          "revenue": 708.0,
+          "cogs": 265.5,
+          "gross_profit": 442.5,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P03",
+          "product_name": "LED Fairy Light String",
+          "category": "Lighting",
+          "units_sold": 47,
+          "unit_price": 22.0,
+          "revenue": 1034.0,
+          "cogs": 376.0,
+          "gross_profit": 658.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P04",
+          "product_name": "Neon Sign Rental (custom)",
+          "category": "Lighting",
+          "units_sold": 13,
+          "unit_price": 80.0,
+          "revenue": 1040.0,
+          "cogs": 325.0,
+          "gross_profit": 715.0,
+          "gp_margin_pct": 68.8
+        },
+        {
+          "product_id": "P05",
+          "product_name": "Flower Wall Panel",
+          "category": "Florals",
+          "units_sold": 16,
+          "unit_price": 95.0,
+          "revenue": 1520.0,
+          "cogs": 560.0,
+          "gross_profit": 960.0,
+          "gp_margin_pct": 63.2
+        },
+        {
+          "product_id": "P06",
+          "product_name": "Centerpiece Arrangement",
+          "category": "Florals",
+          "units_sold": 28,
+          "unit_price": 60.0,
+          "revenue": 1680.0,
+          "cogs": 616.0,
+          "gross_profit": 1064.0,
+          "gp_margin_pct": 63.3
+        },
+        {
+          "product_id": "P07",
+          "product_name": "Table Runner (satin)",
+          "category": "Linens",
+          "units_sold": 69,
+          "unit_price": 9.0,
+          "revenue": 621.0,
+          "cogs": 241.5,
+          "gross_profit": 379.5,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P08",
+          "product_name": "Chair Sash Set (10 pcs)",
+          "category": "Linens",
+          "units_sold": 55,
+          "unit_price": 15.0,
+          "revenue": 825.0,
+          "cogs": 330.0,
+          "gross_profit": 495.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P09",
+          "product_name": "Photo Booth Backdrop",
+          "category": "Backdrops",
+          "units_sold": 28,
+          "unit_price": 55.0,
+          "revenue": 1540.0,
+          "cogs": 560.0,
+          "gross_profit": 980.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P10",
+          "product_name": "Sequin Backdrop Panel",
+          "category": "Backdrops",
+          "units_sold": 22,
+          "unit_price": 70.0,
+          "revenue": 1540.0,
+          "cogs": 616.0,
+          "gross_profit": 924.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P11",
+          "product_name": "Candle Holder Set",
+          "category": "Accessories",
+          "units_sold": 48,
+          "unit_price": 14.0,
+          "revenue": 672.0,
+          "cogs": 240.0,
+          "gross_profit": 432.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P12",
+          "product_name": "Confetti Cannon",
+          "category": "Accessories",
+          "units_sold": 34,
+          "unit_price": 18.0,
+          "revenue": 612.0,
+          "cogs": 238.0,
+          "gross_profit": 374.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P13",
+          "product_name": "Marquee Letter Rental",
+          "category": "Signage",
+          "units_sold": 16,
+          "unit_price": 40.0,
+          "revenue": 640.0,
+          "cogs": 240.0,
+          "gross_profit": 400.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P14",
+          "product_name": "Welcome Sign Board",
+          "category": "Signage",
+          "units_sold": 30,
+          "unit_price": 28.0,
+          "revenue": 840.0,
+          "cogs": 300.0,
+          "gross_profit": 540.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P15",
+          "product_name": "Full Event Setup Service",
+          "category": "Services",
+          "units_sold": 8,
+          "unit_price": 250.0,
+          "revenue": 2000.0,
+          "cogs": 640.0,
+          "gross_profit": 1360.0,
+          "gp_margin_pct": 68.0
+        }
+      ]
+    },
+    {
+      "month": "May",
+      "month_num": 5,
+      "total_revenue": 19436.0,
+      "total_cogs": 7129.5,
+      "gross_profit": 12306.5,
+      "fixed_overhead": 2200,
+      "variable_overhead": 1166.16,
+      "total_overhead": 3366.16,
+      "net_profit": 8940.34,
+      "net_margin_pct": 46.0,
+      "is_profitable": true,
+      "top_products": [
+        {
+          "name": "Full Event Setup Service",
+          "revenue": 2250.0,
+          "units": 9
+        },
+        {
+          "name": "Centerpiece Arrangement",
+          "revenue": 2160.0,
+          "units": 36
+        },
+        {
+          "name": "Balloon Arch Kit",
+          "revenue": 1935.0,
+          "units": 43
+        }
+      ],
+      "product_sales": [
+        {
+          "product_id": "P01",
+          "product_name": "Balloon Arch Kit",
+          "category": "Balloons",
+          "units_sold": 43,
+          "unit_price": 45.0,
+          "revenue": 1935.0,
+          "cogs": 774.0,
+          "gross_profit": 1161.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P02",
+          "product_name": "Foil Number Balloons",
+          "category": "Balloons",
+          "units_sold": 79,
+          "unit_price": 12.0,
+          "revenue": 948.0,
+          "cogs": 355.5,
+          "gross_profit": 592.5,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P03",
+          "product_name": "LED Fairy Light String",
+          "category": "Lighting",
+          "units_sold": 57,
+          "unit_price": 22.0,
+          "revenue": 1254.0,
+          "cogs": 456.0,
+          "gross_profit": 798.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P04",
+          "product_name": "Neon Sign Rental (custom)",
+          "category": "Lighting",
+          "units_sold": 15,
+          "unit_price": 80.0,
+          "revenue": 1200.0,
+          "cogs": 375.0,
+          "gross_profit": 825.0,
+          "gp_margin_pct": 68.8
+        },
+        {
+          "product_id": "P05",
+          "product_name": "Flower Wall Panel",
+          "category": "Florals",
+          "units_sold": 20,
+          "unit_price": 95.0,
+          "revenue": 1900.0,
+          "cogs": 700.0,
+          "gross_profit": 1200.0,
+          "gp_margin_pct": 63.2
+        },
+        {
+          "product_id": "P06",
+          "product_name": "Centerpiece Arrangement",
+          "category": "Florals",
+          "units_sold": 36,
+          "unit_price": 60.0,
+          "revenue": 2160.0,
+          "cogs": 792.0,
+          "gross_profit": 1368.0,
+          "gp_margin_pct": 63.3
+        },
+        {
+          "product_id": "P07",
+          "product_name": "Table Runner (satin)",
+          "category": "Linens",
+          "units_sold": 78,
+          "unit_price": 9.0,
+          "revenue": 702.0,
+          "cogs": 273.0,
+          "gross_profit": 429.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P08",
+          "product_name": "Chair Sash Set (10 pcs)",
+          "category": "Linens",
+          "units_sold": 57,
+          "unit_price": 15.0,
+          "revenue": 855.0,
+          "cogs": 342.0,
+          "gross_profit": 513.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P09",
+          "product_name": "Photo Booth Backdrop",
+          "category": "Backdrops",
+          "units_sold": 26,
+          "unit_price": 55.0,
+          "revenue": 1430.0,
+          "cogs": 520.0,
+          "gross_profit": 910.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P10",
+          "product_name": "Sequin Backdrop Panel",
+          "category": "Backdrops",
+          "units_sold": 22,
+          "unit_price": 70.0,
+          "revenue": 1540.0,
+          "cogs": 616.0,
+          "gross_profit": 924.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P11",
+          "product_name": "Candle Holder Set",
+          "category": "Accessories",
+          "units_sold": 47,
+          "unit_price": 14.0,
+          "revenue": 658.0,
+          "cogs": 235.0,
+          "gross_profit": 423.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P12",
+          "product_name": "Confetti Cannon",
+          "category": "Accessories",
+          "units_sold": 48,
+          "unit_price": 18.0,
+          "revenue": 864.0,
+          "cogs": 336.0,
+          "gross_profit": 528.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P13",
+          "product_name": "Marquee Letter Rental",
+          "category": "Signage",
+          "units_sold": 19,
+          "unit_price": 40.0,
+          "revenue": 760.0,
+          "cogs": 285.0,
+          "gross_profit": 475.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P14",
+          "product_name": "Welcome Sign Board",
+          "category": "Signage",
+          "units_sold": 35,
+          "unit_price": 28.0,
+          "revenue": 980.0,
+          "cogs": 350.0,
+          "gross_profit": 630.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P15",
+          "product_name": "Full Event Setup Service",
+          "category": "Services",
+          "units_sold": 9,
+          "unit_price": 250.0,
+          "revenue": 2250.0,
+          "cogs": 720.0,
+          "gross_profit": 1530.0,
+          "gp_margin_pct": 68.0
+        }
+      ]
+    },
+    {
+      "month": "June",
+      "month_num": 6,
+      "total_revenue": 27665.0,
+      "total_cogs": 10171.0,
+      "gross_profit": 17494.0,
+      "fixed_overhead": 2200,
+      "variable_overhead": 1659.9,
+      "total_overhead": 3859.9,
+      "net_profit": 13634.1,
+      "net_margin_pct": 49.3,
+      "is_profitable": true,
+      "top_products": [
+        {
+          "name": "Full Event Setup Service",
+          "revenue": 3000.0,
+          "units": 12
+        },
+        {
+          "name": "Centerpiece Arrangement",
+          "revenue": 2940.0,
+          "units": 49
+        },
+        {
+          "name": "Photo Booth Backdrop",
+          "revenue": 2585.0,
+          "units": 47
+        }
+      ],
+      "product_sales": [
+        {
+          "product_id": "P01",
+          "product_name": "Balloon Arch Kit",
+          "category": "Balloons",
+          "units_sold": 54,
+          "unit_price": 45.0,
+          "revenue": 2430.0,
+          "cogs": 972.0,
+          "gross_profit": 1458.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P02",
+          "product_name": "Foil Number Balloons",
+          "category": "Balloons",
+          "units_sold": 125,
+          "unit_price": 12.0,
+          "revenue": 1500.0,
+          "cogs": 562.5,
+          "gross_profit": 937.5,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P03",
+          "product_name": "LED Fairy Light String",
+          "category": "Lighting",
+          "units_sold": 82,
+          "unit_price": 22.0,
+          "revenue": 1804.0,
+          "cogs": 656.0,
+          "gross_profit": 1148.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P04",
+          "product_name": "Neon Sign Rental (custom)",
+          "category": "Lighting",
+          "units_sold": 19,
+          "unit_price": 80.0,
+          "revenue": 1520.0,
+          "cogs": 475.0,
+          "gross_profit": 1045.0,
+          "gp_margin_pct": 68.8
+        },
+        {
+          "product_id": "P05",
+          "product_name": "Flower Wall Panel",
+          "category": "Florals",
+          "units_sold": 25,
+          "unit_price": 95.0,
+          "revenue": 2375.0,
+          "cogs": 875.0,
+          "gross_profit": 1500.0,
+          "gp_margin_pct": 63.2
+        },
+        {
+          "product_id": "P06",
+          "product_name": "Centerpiece Arrangement",
+          "category": "Florals",
+          "units_sold": 49,
+          "unit_price": 60.0,
+          "revenue": 2940.0,
+          "cogs": 1078.0,
+          "gross_profit": 1862.0,
+          "gp_margin_pct": 63.3
+        },
+        {
+          "product_id": "P07",
+          "product_name": "Table Runner (satin)",
+          "category": "Linens",
+          "units_sold": 117,
+          "unit_price": 9.0,
+          "revenue": 1053.0,
+          "cogs": 409.5,
+          "gross_profit": 643.5,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P08",
+          "product_name": "Chair Sash Set (10 pcs)",
+          "category": "Linens",
+          "units_sold": 100,
+          "unit_price": 15.0,
+          "revenue": 1500.0,
+          "cogs": 600.0,
+          "gross_profit": 900.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P09",
+          "product_name": "Photo Booth Backdrop",
+          "category": "Backdrops",
+          "units_sold": 47,
+          "unit_price": 55.0,
+          "revenue": 2585.0,
+          "cogs": 940.0,
+          "gross_profit": 1645.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P10",
+          "product_name": "Sequin Backdrop Panel",
+          "category": "Backdrops",
+          "units_sold": 33,
+          "unit_price": 70.0,
+          "revenue": 2310.0,
+          "cogs": 924.0,
+          "gross_profit": 1386.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P11",
+          "product_name": "Candle Holder Set",
+          "category": "Accessories",
+          "units_sold": 70,
+          "unit_price": 14.0,
+          "revenue": 980.0,
+          "cogs": 350.0,
+          "gross_profit": 630.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P12",
+          "product_name": "Confetti Cannon",
+          "category": "Accessories",
+          "units_sold": 72,
+          "unit_price": 18.0,
+          "revenue": 1296.0,
+          "cogs": 504.0,
+          "gross_profit": 792.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P13",
+          "product_name": "Marquee Letter Rental",
+          "category": "Signage",
+          "units_sold": 25,
+          "unit_price": 40.0,
+          "revenue": 1000.0,
+          "cogs": 375.0,
+          "gross_profit": 625.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P14",
+          "product_name": "Welcome Sign Board",
+          "category": "Signage",
+          "units_sold": 49,
+          "unit_price": 28.0,
+          "revenue": 1372.0,
+          "cogs": 490.0,
+          "gross_profit": 882.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P15",
+          "product_name": "Full Event Setup Service",
+          "category": "Services",
+          "units_sold": 12,
+          "unit_price": 250.0,
+          "revenue": 3000.0,
+          "cogs": 960.0,
+          "gross_profit": 2040.0,
+          "gp_margin_pct": 68.0
+        }
+      ]
+    },
+    {
+      "month": "July",
+      "month_num": 7,
+      "total_revenue": 17986.0,
+      "total_cogs": 6606.5,
+      "gross_profit": 11379.5,
+      "fixed_overhead": 2200,
+      "variable_overhead": 1079.16,
+      "total_overhead": 3279.16,
+      "net_profit": 8100.34,
+      "net_margin_pct": 45.0,
+      "is_profitable": true,
+      "top_products": [
+        {
+          "name": "Full Event Setup Service",
+          "revenue": 2000.0,
+          "units": 8
+        },
+        {
+          "name": "Centerpiece Arrangement",
+          "revenue": 1800.0,
+          "units": 30
+        },
+        {
+          "name": "Sequin Backdrop Panel",
+          "revenue": 1680.0,
+          "units": 24
+        }
+      ],
+      "product_sales": [
+        {
+          "product_id": "P01",
+          "product_name": "Balloon Arch Kit",
+          "category": "Balloons",
+          "units_sold": 31,
+          "unit_price": 45.0,
+          "revenue": 1395.0,
+          "cogs": 558.0,
+          "gross_profit": 837.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P02",
+          "product_name": "Foil Number Balloons",
+          "category": "Balloons",
+          "units_sold": 74,
+          "unit_price": 12.0,
+          "revenue": 888.0,
+          "cogs": 333.0,
+          "gross_profit": 555.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P03",
+          "product_name": "LED Fairy Light String",
+          "category": "Lighting",
+          "units_sold": 58,
+          "unit_price": 22.0,
+          "revenue": 1276.0,
+          "cogs": 464.0,
+          "gross_profit": 812.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P04",
+          "product_name": "Neon Sign Rental (custom)",
+          "category": "Lighting",
+          "units_sold": 13,
+          "unit_price": 80.0,
+          "revenue": 1040.0,
+          "cogs": 325.0,
+          "gross_profit": 715.0,
+          "gp_margin_pct": 68.8
+        },
+        {
+          "product_id": "P05",
+          "product_name": "Flower Wall Panel",
+          "category": "Florals",
+          "units_sold": 15,
+          "unit_price": 95.0,
+          "revenue": 1425.0,
+          "cogs": 525.0,
+          "gross_profit": 900.0,
+          "gp_margin_pct": 63.2
+        },
+        {
+          "product_id": "P06",
+          "product_name": "Centerpiece Arrangement",
+          "category": "Florals",
+          "units_sold": 30,
+          "unit_price": 60.0,
+          "revenue": 1800.0,
+          "cogs": 660.0,
+          "gross_profit": 1140.0,
+          "gp_margin_pct": 63.3
+        },
+        {
+          "product_id": "P07",
+          "product_name": "Table Runner (satin)",
+          "category": "Linens",
+          "units_sold": 93,
+          "unit_price": 9.0,
+          "revenue": 837.0,
+          "cogs": 325.5,
+          "gross_profit": 511.5,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P08",
+          "product_name": "Chair Sash Set (10 pcs)",
+          "category": "Linens",
+          "units_sold": 63,
+          "unit_price": 15.0,
+          "revenue": 945.0,
+          "cogs": 378.0,
+          "gross_profit": 567.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P09",
+          "product_name": "Photo Booth Backdrop",
+          "category": "Backdrops",
+          "units_sold": 30,
+          "unit_price": 55.0,
+          "revenue": 1650.0,
+          "cogs": 600.0,
+          "gross_profit": 1050.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P10",
+          "product_name": "Sequin Backdrop Panel",
+          "category": "Backdrops",
+          "units_sold": 24,
+          "unit_price": 70.0,
+          "revenue": 1680.0,
+          "cogs": 672.0,
+          "gross_profit": 1008.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P11",
+          "product_name": "Candle Holder Set",
+          "category": "Accessories",
+          "units_sold": 42,
+          "unit_price": 14.0,
+          "revenue": 588.0,
+          "cogs": 210.0,
+          "gross_profit": 378.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P12",
+          "product_name": "Confetti Cannon",
+          "category": "Accessories",
+          "units_sold": 43,
+          "unit_price": 18.0,
+          "revenue": 774.0,
+          "cogs": 301.0,
+          "gross_profit": 473.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P13",
+          "product_name": "Marquee Letter Rental",
+          "category": "Signage",
+          "units_sold": 17,
+          "unit_price": 40.0,
+          "revenue": 680.0,
+          "cogs": 255.0,
+          "gross_profit": 425.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P14",
+          "product_name": "Welcome Sign Board",
+          "category": "Signage",
+          "units_sold": 36,
+          "unit_price": 28.0,
+          "revenue": 1008.0,
+          "cogs": 360.0,
+          "gross_profit": 648.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P15",
+          "product_name": "Full Event Setup Service",
+          "category": "Services",
+          "units_sold": 8,
+          "unit_price": 250.0,
+          "revenue": 2000.0,
+          "cogs": 640.0,
+          "gross_profit": 1360.0,
+          "gp_margin_pct": 68.0
+        }
+      ]
+    },
+    {
+      "month": "August",
+      "month_num": 8,
+      "total_revenue": 17213.0,
+      "total_cogs": 6332.5,
+      "gross_profit": 10880.5,
+      "fixed_overhead": 2200,
+      "variable_overhead": 1032.78,
+      "total_overhead": 3232.78,
+      "net_profit": 7647.72,
+      "net_margin_pct": 44.4,
+      "is_profitable": true,
+      "top_products": [
+        {
+          "name": "Centerpiece Arrangement",
+          "revenue": 1980.0,
+          "units": 33
+        },
+        {
+          "name": "Flower Wall Panel",
+          "revenue": 1805.0,
+          "units": 19
+        },
+        {
+          "name": "Full Event Setup Service",
+          "revenue": 1750.0,
+          "units": 7
+        }
+      ],
+      "product_sales": [
+        {
+          "product_id": "P01",
+          "product_name": "Balloon Arch Kit",
+          "category": "Balloons",
+          "units_sold": 35,
+          "unit_price": 45.0,
+          "revenue": 1575.0,
+          "cogs": 630.0,
+          "gross_profit": 945.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P02",
+          "product_name": "Foil Number Balloons",
+          "category": "Balloons",
+          "units_sold": 60,
+          "unit_price": 12.0,
+          "revenue": 720.0,
+          "cogs": 270.0,
+          "gross_profit": 450.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P03",
+          "product_name": "LED Fairy Light String",
+          "category": "Lighting",
+          "units_sold": 50,
+          "unit_price": 22.0,
+          "revenue": 1100.0,
+          "cogs": 400.0,
+          "gross_profit": 700.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P04",
+          "product_name": "Neon Sign Rental (custom)",
+          "category": "Lighting",
+          "units_sold": 12,
+          "unit_price": 80.0,
+          "revenue": 960.0,
+          "cogs": 300.0,
+          "gross_profit": 660.0,
+          "gp_margin_pct": 68.8
+        },
+        {
+          "product_id": "P05",
+          "product_name": "Flower Wall Panel",
+          "category": "Florals",
+          "units_sold": 19,
+          "unit_price": 95.0,
+          "revenue": 1805.0,
+          "cogs": 665.0,
+          "gross_profit": 1140.0,
+          "gp_margin_pct": 63.2
+        },
+        {
+          "product_id": "P06",
+          "product_name": "Centerpiece Arrangement",
+          "category": "Florals",
+          "units_sold": 33,
+          "unit_price": 60.0,
+          "revenue": 1980.0,
+          "cogs": 726.0,
+          "gross_profit": 1254.0,
+          "gp_margin_pct": 63.3
+        },
+        {
+          "product_id": "P07",
+          "product_name": "Table Runner (satin)",
+          "category": "Linens",
+          "units_sold": 71,
+          "unit_price": 9.0,
+          "revenue": 639.0,
+          "cogs": 248.5,
+          "gross_profit": 390.5,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P08",
+          "product_name": "Chair Sash Set (10 pcs)",
+          "category": "Linens",
+          "units_sold": 59,
+          "unit_price": 15.0,
+          "revenue": 885.0,
+          "cogs": 354.0,
+          "gross_profit": 531.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P09",
+          "product_name": "Photo Booth Backdrop",
+          "category": "Backdrops",
+          "units_sold": 23,
+          "unit_price": 55.0,
+          "revenue": 1265.0,
+          "cogs": 460.0,
+          "gross_profit": 805.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P10",
+          "product_name": "Sequin Backdrop Panel",
+          "category": "Backdrops",
+          "units_sold": 23,
+          "unit_price": 70.0,
+          "revenue": 1610.0,
+          "cogs": 644.0,
+          "gross_profit": 966.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P11",
+          "product_name": "Candle Holder Set",
+          "category": "Accessories",
+          "units_sold": 51,
+          "unit_price": 14.0,
+          "revenue": 714.0,
+          "cogs": 255.0,
+          "gross_profit": 459.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P12",
+          "product_name": "Confetti Cannon",
+          "category": "Accessories",
+          "units_sold": 35,
+          "unit_price": 18.0,
+          "revenue": 630.0,
+          "cogs": 245.0,
+          "gross_profit": 385.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P13",
+          "product_name": "Marquee Letter Rental",
+          "category": "Signage",
+          "units_sold": 15,
+          "unit_price": 40.0,
+          "revenue": 600.0,
+          "cogs": 225.0,
+          "gross_profit": 375.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P14",
+          "product_name": "Welcome Sign Board",
+          "category": "Signage",
+          "units_sold": 35,
+          "unit_price": 28.0,
+          "revenue": 980.0,
+          "cogs": 350.0,
+          "gross_profit": 630.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P15",
+          "product_name": "Full Event Setup Service",
+          "category": "Services",
+          "units_sold": 7,
+          "unit_price": 250.0,
+          "revenue": 1750.0,
+          "cogs": 560.0,
+          "gross_profit": 1190.0,
+          "gp_margin_pct": 68.0
+        }
+      ]
+    },
+    {
+      "month": "September",
+      "month_num": 9,
+      "total_revenue": 20179.0,
+      "total_cogs": 7427.5,
+      "gross_profit": 12751.5,
+      "fixed_overhead": 2200,
+      "variable_overhead": 1210.74,
+      "total_overhead": 3410.74,
+      "net_profit": 9340.76,
+      "net_margin_pct": 46.3,
+      "is_profitable": true,
+      "top_products": [
+        {
+          "name": "Full Event Setup Service",
+          "revenue": 2000.0,
+          "units": 8
+        },
+        {
+          "name": "Centerpiece Arrangement",
+          "revenue": 1980.0,
+          "units": 33
+        },
+        {
+          "name": "Balloon Arch Kit",
+          "revenue": 1935.0,
+          "units": 43
+        }
+      ],
+      "product_sales": [
+        {
+          "product_id": "P01",
+          "product_name": "Balloon Arch Kit",
+          "category": "Balloons",
+          "units_sold": 43,
+          "unit_price": 45.0,
+          "revenue": 1935.0,
+          "cogs": 774.0,
+          "gross_profit": 1161.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P02",
+          "product_name": "Foil Number Balloons",
+          "category": "Balloons",
+          "units_sold": 80,
+          "unit_price": 12.0,
+          "revenue": 960.0,
+          "cogs": 360.0,
+          "gross_profit": 600.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P03",
+          "product_name": "LED Fairy Light String",
+          "category": "Lighting",
+          "units_sold": 65,
+          "unit_price": 22.0,
+          "revenue": 1430.0,
+          "cogs": 520.0,
+          "gross_profit": 910.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P04",
+          "product_name": "Neon Sign Rental (custom)",
+          "category": "Lighting",
+          "units_sold": 15,
+          "unit_price": 80.0,
+          "revenue": 1200.0,
+          "cogs": 375.0,
+          "gross_profit": 825.0,
+          "gp_margin_pct": 68.8
+        },
+        {
+          "product_id": "P05",
+          "product_name": "Flower Wall Panel",
+          "category": "Florals",
+          "units_sold": 17,
+          "unit_price": 95.0,
+          "revenue": 1615.0,
+          "cogs": 595.0,
+          "gross_profit": 1020.0,
+          "gp_margin_pct": 63.2
+        },
+        {
+          "product_id": "P06",
+          "product_name": "Centerpiece Arrangement",
+          "category": "Florals",
+          "units_sold": 33,
+          "unit_price": 60.0,
+          "revenue": 1980.0,
+          "cogs": 726.0,
+          "gross_profit": 1254.0,
+          "gp_margin_pct": 63.3
+        },
+        {
+          "product_id": "P07",
+          "product_name": "Table Runner (satin)",
+          "category": "Linens",
+          "units_sold": 77,
+          "unit_price": 9.0,
+          "revenue": 693.0,
+          "cogs": 269.5,
+          "gross_profit": 423.5,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P08",
+          "product_name": "Chair Sash Set (10 pcs)",
+          "category": "Linens",
+          "units_sold": 79,
+          "unit_price": 15.0,
+          "revenue": 1185.0,
+          "cogs": 474.0,
+          "gross_profit": 711.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P09",
+          "product_name": "Photo Booth Backdrop",
+          "category": "Backdrops",
+          "units_sold": 33,
+          "unit_price": 55.0,
+          "revenue": 1815.0,
+          "cogs": 660.0,
+          "gross_profit": 1155.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P10",
+          "product_name": "Sequin Backdrop Panel",
+          "category": "Backdrops",
+          "units_sold": 27,
+          "unit_price": 70.0,
+          "revenue": 1890.0,
+          "cogs": 756.0,
+          "gross_profit": 1134.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P11",
+          "product_name": "Candle Holder Set",
+          "category": "Accessories",
+          "units_sold": 51,
+          "unit_price": 14.0,
+          "revenue": 714.0,
+          "cogs": 255.0,
+          "gross_profit": 459.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P12",
+          "product_name": "Confetti Cannon",
+          "category": "Accessories",
+          "units_sold": 39,
+          "unit_price": 18.0,
+          "revenue": 702.0,
+          "cogs": 273.0,
+          "gross_profit": 429.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P13",
+          "product_name": "Marquee Letter Rental",
+          "category": "Signage",
+          "units_sold": 20,
+          "unit_price": 40.0,
+          "revenue": 800.0,
+          "cogs": 300.0,
+          "gross_profit": 500.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P14",
+          "product_name": "Welcome Sign Board",
+          "category": "Signage",
+          "units_sold": 45,
+          "unit_price": 28.0,
+          "revenue": 1260.0,
+          "cogs": 450.0,
+          "gross_profit": 810.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P15",
+          "product_name": "Full Event Setup Service",
+          "category": "Services",
+          "units_sold": 8,
+          "unit_price": 250.0,
+          "revenue": 2000.0,
+          "cogs": 640.0,
+          "gross_profit": 1360.0,
+          "gp_margin_pct": 68.0
+        }
+      ]
+    },
+    {
+      "month": "October",
+      "month_num": 10,
+      "total_revenue": 23847.0,
+      "total_cogs": 8742.0,
+      "gross_profit": 15105.0,
+      "fixed_overhead": 2200,
+      "variable_overhead": 1430.82,
+      "total_overhead": 3630.82,
+      "net_profit": 11474.18,
+      "net_margin_pct": 48.1,
+      "is_profitable": true,
+      "top_products": [
+        {
+          "name": "Full Event Setup Service",
+          "revenue": 2750.0,
+          "units": 11
+        },
+        {
+          "name": "Centerpiece Arrangement",
+          "revenue": 2460.0,
+          "units": 41
+        },
+        {
+          "name": "Photo Booth Backdrop",
+          "revenue": 2200.0,
+          "units": 40
+        }
+      ],
+      "product_sales": [
+        {
+          "product_id": "P01",
+          "product_name": "Balloon Arch Kit",
+          "category": "Balloons",
+          "units_sold": 47,
+          "unit_price": 45.0,
+          "revenue": 2115.0,
+          "cogs": 846.0,
+          "gross_profit": 1269.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P02",
+          "product_name": "Foil Number Balloons",
+          "category": "Balloons",
+          "units_sold": 83,
+          "unit_price": 12.0,
+          "revenue": 996.0,
+          "cogs": 373.5,
+          "gross_profit": 622.5,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P03",
+          "product_name": "LED Fairy Light String",
+          "category": "Lighting",
+          "units_sold": 77,
+          "unit_price": 22.0,
+          "revenue": 1694.0,
+          "cogs": 616.0,
+          "gross_profit": 1078.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P04",
+          "product_name": "Neon Sign Rental (custom)",
+          "category": "Lighting",
+          "units_sold": 19,
+          "unit_price": 80.0,
+          "revenue": 1520.0,
+          "cogs": 475.0,
+          "gross_profit": 1045.0,
+          "gp_margin_pct": 68.8
+        },
+        {
+          "product_id": "P05",
+          "product_name": "Flower Wall Panel",
+          "category": "Florals",
+          "units_sold": 21,
+          "unit_price": 95.0,
+          "revenue": 1995.0,
+          "cogs": 735.0,
+          "gross_profit": 1260.0,
+          "gp_margin_pct": 63.2
+        },
+        {
+          "product_id": "P06",
+          "product_name": "Centerpiece Arrangement",
+          "category": "Florals",
+          "units_sold": 41,
+          "unit_price": 60.0,
+          "revenue": 2460.0,
+          "cogs": 902.0,
+          "gross_profit": 1558.0,
+          "gp_margin_pct": 63.3
+        },
+        {
+          "product_id": "P07",
+          "product_name": "Table Runner (satin)",
+          "category": "Linens",
+          "units_sold": 109,
+          "unit_price": 9.0,
+          "revenue": 981.0,
+          "cogs": 381.5,
+          "gross_profit": 599.5,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P08",
+          "product_name": "Chair Sash Set (10 pcs)",
+          "category": "Linens",
+          "units_sold": 78,
+          "unit_price": 15.0,
+          "revenue": 1170.0,
+          "cogs": 468.0,
+          "gross_profit": 702.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P09",
+          "product_name": "Photo Booth Backdrop",
+          "category": "Backdrops",
+          "units_sold": 40,
+          "unit_price": 55.0,
+          "revenue": 2200.0,
+          "cogs": 800.0,
+          "gross_profit": 1400.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P10",
+          "product_name": "Sequin Backdrop Panel",
+          "category": "Backdrops",
+          "units_sold": 29,
+          "unit_price": 70.0,
+          "revenue": 2030.0,
+          "cogs": 812.0,
+          "gross_profit": 1218.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P11",
+          "product_name": "Candle Holder Set",
+          "category": "Accessories",
+          "units_sold": 60,
+          "unit_price": 14.0,
+          "revenue": 840.0,
+          "cogs": 300.0,
+          "gross_profit": 540.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P12",
+          "product_name": "Confetti Cannon",
+          "category": "Accessories",
+          "units_sold": 54,
+          "unit_price": 18.0,
+          "revenue": 972.0,
+          "cogs": 378.0,
+          "gross_profit": 594.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P13",
+          "product_name": "Marquee Letter Rental",
+          "category": "Signage",
+          "units_sold": 23,
+          "unit_price": 40.0,
+          "revenue": 920.0,
+          "cogs": 345.0,
+          "gross_profit": 575.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P14",
+          "product_name": "Welcome Sign Board",
+          "category": "Signage",
+          "units_sold": 43,
+          "unit_price": 28.0,
+          "revenue": 1204.0,
+          "cogs": 430.0,
+          "gross_profit": 774.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P15",
+          "product_name": "Full Event Setup Service",
+          "category": "Services",
+          "units_sold": 11,
+          "unit_price": 250.0,
+          "revenue": 2750.0,
+          "cogs": 880.0,
+          "gross_profit": 1870.0,
+          "gp_margin_pct": 68.0
+        }
+      ]
+    },
+    {
+      "month": "November",
+      "month_num": 11,
+      "total_revenue": 22104.0,
+      "total_cogs": 8096.5,
+      "gross_profit": 14007.5,
+      "fixed_overhead": 2200,
+      "variable_overhead": 1326.24,
+      "total_overhead": 3526.24,
+      "net_profit": 10481.26,
+      "net_margin_pct": 47.4,
+      "is_profitable": true,
+      "top_products": [
+        {
+          "name": "Full Event Setup Service",
+          "revenue": 3000.0,
+          "units": 12
+        },
+        {
+          "name": "Balloon Arch Kit",
+          "revenue": 2250.0,
+          "units": 50
+        },
+        {
+          "name": "Centerpiece Arrangement",
+          "revenue": 2100.0,
+          "units": 35
+        }
+      ],
+      "product_sales": [
+        {
+          "product_id": "P01",
+          "product_name": "Balloon Arch Kit",
+          "category": "Balloons",
+          "units_sold": 50,
+          "unit_price": 45.0,
+          "revenue": 2250.0,
+          "cogs": 900.0,
+          "gross_profit": 1350.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P02",
+          "product_name": "Foil Number Balloons",
+          "category": "Balloons",
+          "units_sold": 91,
+          "unit_price": 12.0,
+          "revenue": 1092.0,
+          "cogs": 409.5,
+          "gross_profit": 682.5,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P03",
+          "product_name": "LED Fairy Light String",
+          "category": "Lighting",
+          "units_sold": 64,
+          "unit_price": 22.0,
+          "revenue": 1408.0,
+          "cogs": 512.0,
+          "gross_profit": 896.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P04",
+          "product_name": "Neon Sign Rental (custom)",
+          "category": "Lighting",
+          "units_sold": 16,
+          "unit_price": 80.0,
+          "revenue": 1280.0,
+          "cogs": 400.0,
+          "gross_profit": 880.0,
+          "gp_margin_pct": 68.8
+        },
+        {
+          "product_id": "P05",
+          "product_name": "Flower Wall Panel",
+          "category": "Florals",
+          "units_sold": 19,
+          "unit_price": 95.0,
+          "revenue": 1805.0,
+          "cogs": 665.0,
+          "gross_profit": 1140.0,
+          "gp_margin_pct": 63.2
+        },
+        {
+          "product_id": "P06",
+          "product_name": "Centerpiece Arrangement",
+          "category": "Florals",
+          "units_sold": 35,
+          "unit_price": 60.0,
+          "revenue": 2100.0,
+          "cogs": 770.0,
+          "gross_profit": 1330.0,
+          "gp_margin_pct": 63.3
+        },
+        {
+          "product_id": "P07",
+          "product_name": "Table Runner (satin)",
+          "category": "Linens",
+          "units_sold": 94,
+          "unit_price": 9.0,
+          "revenue": 846.0,
+          "cogs": 329.0,
+          "gross_profit": 517.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P08",
+          "product_name": "Chair Sash Set (10 pcs)",
+          "category": "Linens",
+          "units_sold": 79,
+          "unit_price": 15.0,
+          "revenue": 1185.0,
+          "cogs": 474.0,
+          "gross_profit": 711.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P09",
+          "product_name": "Photo Booth Backdrop",
+          "category": "Backdrops",
+          "units_sold": 30,
+          "unit_price": 55.0,
+          "revenue": 1650.0,
+          "cogs": 600.0,
+          "gross_profit": 1050.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P10",
+          "product_name": "Sequin Backdrop Panel",
+          "category": "Backdrops",
+          "units_sold": 25,
+          "unit_price": 70.0,
+          "revenue": 1750.0,
+          "cogs": 700.0,
+          "gross_profit": 1050.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P11",
+          "product_name": "Candle Holder Set",
+          "category": "Accessories",
+          "units_sold": 52,
+          "unit_price": 14.0,
+          "revenue": 728.0,
+          "cogs": 260.0,
+          "gross_profit": 468.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P12",
+          "product_name": "Confetti Cannon",
+          "category": "Accessories",
+          "units_sold": 51,
+          "unit_price": 18.0,
+          "revenue": 918.0,
+          "cogs": 357.0,
+          "gross_profit": 561.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P13",
+          "product_name": "Marquee Letter Rental",
+          "category": "Signage",
+          "units_sold": 18,
+          "unit_price": 40.0,
+          "revenue": 720.0,
+          "cogs": 270.0,
+          "gross_profit": 450.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P14",
+          "product_name": "Welcome Sign Board",
+          "category": "Signage",
+          "units_sold": 49,
+          "unit_price": 28.0,
+          "revenue": 1372.0,
+          "cogs": 490.0,
+          "gross_profit": 882.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P15",
+          "product_name": "Full Event Setup Service",
+          "category": "Services",
+          "units_sold": 12,
+          "unit_price": 250.0,
+          "revenue": 3000.0,
+          "cogs": 960.0,
+          "gross_profit": 2040.0,
+          "gp_margin_pct": 68.0
+        }
+      ]
+    },
+    {
+      "month": "December",
+      "month_num": 12,
+      "total_revenue": 29833.0,
+      "total_cogs": 10947.5,
+      "gross_profit": 18885.5,
+      "fixed_overhead": 2200,
+      "variable_overhead": 1789.98,
+      "total_overhead": 3989.98,
+      "net_profit": 14895.52,
+      "net_margin_pct": 49.9,
+      "is_profitable": true,
+      "top_products": [
+        {
+          "name": "Centerpiece Arrangement",
+          "revenue": 3540.0,
+          "units": 59
+        },
+        {
+          "name": "Full Event Setup Service",
+          "revenue": 3500.0,
+          "units": 14
+        },
+        {
+          "name": "Sequin Backdrop Panel",
+          "revenue": 2800.0,
+          "units": 40
+        }
+      ],
+      "product_sales": [
+        {
+          "product_id": "P01",
+          "product_name": "Balloon Arch Kit",
+          "category": "Balloons",
+          "units_sold": 52,
+          "unit_price": 45.0,
+          "revenue": 2340.0,
+          "cogs": 936.0,
+          "gross_profit": 1404.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P02",
+          "product_name": "Foil Number Balloons",
+          "category": "Balloons",
+          "units_sold": 110,
+          "unit_price": 12.0,
+          "revenue": 1320.0,
+          "cogs": 495.0,
+          "gross_profit": 825.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P03",
+          "product_name": "LED Fairy Light String",
+          "category": "Lighting",
+          "units_sold": 94,
+          "unit_price": 22.0,
+          "revenue": 2068.0,
+          "cogs": 752.0,
+          "gross_profit": 1316.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P04",
+          "product_name": "Neon Sign Rental (custom)",
+          "category": "Lighting",
+          "units_sold": 20,
+          "unit_price": 80.0,
+          "revenue": 1600.0,
+          "cogs": 500.0,
+          "gross_profit": 1100.0,
+          "gp_margin_pct": 68.8
+        },
+        {
+          "product_id": "P05",
+          "product_name": "Flower Wall Panel",
+          "category": "Florals",
+          "units_sold": 26,
+          "unit_price": 95.0,
+          "revenue": 2470.0,
+          "cogs": 910.0,
+          "gross_profit": 1560.0,
+          "gp_margin_pct": 63.2
+        },
+        {
+          "product_id": "P06",
+          "product_name": "Centerpiece Arrangement",
+          "category": "Florals",
+          "units_sold": 59,
+          "unit_price": 60.0,
+          "revenue": 3540.0,
+          "cogs": 1298.0,
+          "gross_profit": 2242.0,
+          "gp_margin_pct": 63.3
+        },
+        {
+          "product_id": "P07",
+          "product_name": "Table Runner (satin)",
+          "category": "Linens",
+          "units_sold": 137,
+          "unit_price": 9.0,
+          "revenue": 1233.0,
+          "cogs": 479.5,
+          "gross_profit": 753.5,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P08",
+          "product_name": "Chair Sash Set (10 pcs)",
+          "category": "Linens",
+          "units_sold": 104,
+          "unit_price": 15.0,
+          "revenue": 1560.0,
+          "cogs": 624.0,
+          "gross_profit": 936.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P09",
+          "product_name": "Photo Booth Backdrop",
+          "category": "Backdrops",
+          "units_sold": 48,
+          "unit_price": 55.0,
+          "revenue": 2640.0,
+          "cogs": 960.0,
+          "gross_profit": 1680.0,
+          "gp_margin_pct": 63.6
+        },
+        {
+          "product_id": "P10",
+          "product_name": "Sequin Backdrop Panel",
+          "category": "Backdrops",
+          "units_sold": 40,
+          "unit_price": 70.0,
+          "revenue": 2800.0,
+          "cogs": 1120.0,
+          "gross_profit": 1680.0,
+          "gp_margin_pct": 60.0
+        },
+        {
+          "product_id": "P11",
+          "product_name": "Candle Holder Set",
+          "category": "Accessories",
+          "units_sold": 74,
+          "unit_price": 14.0,
+          "revenue": 1036.0,
+          "cogs": 370.0,
+          "gross_profit": 666.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P12",
+          "product_name": "Confetti Cannon",
+          "category": "Accessories",
+          "units_sold": 59,
+          "unit_price": 18.0,
+          "revenue": 1062.0,
+          "cogs": 413.0,
+          "gross_profit": 649.0,
+          "gp_margin_pct": 61.1
+        },
+        {
+          "product_id": "P13",
+          "product_name": "Marquee Letter Rental",
+          "category": "Signage",
+          "units_sold": 26,
+          "unit_price": 40.0,
+          "revenue": 1040.0,
+          "cogs": 390.0,
+          "gross_profit": 650.0,
+          "gp_margin_pct": 62.5
+        },
+        {
+          "product_id": "P14",
+          "product_name": "Welcome Sign Board",
+          "category": "Signage",
+          "units_sold": 58,
+          "unit_price": 28.0,
+          "revenue": 1624.0,
+          "cogs": 580.0,
+          "gross_profit": 1044.0,
+          "gp_margin_pct": 64.3
+        },
+        {
+          "product_id": "P15",
+          "product_name": "Full Event Setup Service",
+          "category": "Services",
+          "units_sold": 14,
+          "unit_price": 250.0,
+          "revenue": 3500.0,
+          "cogs": 1120.0,
+          "gross_profit": 2380.0,
+          "gp_margin_pct": 68.0
+        }
+      ]
+    }
+  ],
+  "product_annual": [
+    {
+      "product_id": "P15",
+      "units": 115,
+      "revenue": 28750.0,
+      "cogs": 9200.0,
+      "gross_profit": 19550.0,
+      "name": "Full Event Setup Service",
+      "category": "Services",
+      "gp_margin_pct": 68.0
+    },
+    {
+      "product_id": "P06",
+      "units": 448,
+      "revenue": 26880.0,
+      "cogs": 9856.0,
+      "gross_profit": 17024.0,
+      "name": "Centerpiece Arrangement",
+      "category": "Florals",
+      "gp_margin_pct": 63.3
+    },
+    {
+      "product_id": "P01",
+      "units": 503,
+      "revenue": 22635.0,
+      "cogs": 9054.0,
+      "gross_profit": 13581.0,
+      "name": "Balloon Arch Kit",
+      "category": "Balloons",
+      "gp_margin_pct": 60.0
+    },
+    {
+      "product_id": "P10",
+      "units": 317,
+      "revenue": 22190.0,
+      "cogs": 8876.0,
+      "gross_profit": 13314.0,
+      "name": "Sequin Backdrop Panel",
+      "category": "Backdrops",
+      "gp_margin_pct": 60.0
+    },
+    {
+      "product_id": "P05",
+      "units": 231,
+      "revenue": 21945.0,
+      "cogs": 8085.0,
+      "gross_profit": 13860.0,
+      "name": "Flower Wall Panel",
+      "category": "Florals",
+      "gp_margin_pct": 63.2
+    },
+    {
+      "product_id": "P09",
+      "units": 386,
+      "revenue": 21230.0,
+      "cogs": 7720.0,
+      "gross_profit": 13510.0,
+      "name": "Photo Booth Backdrop",
+      "category": "Backdrops",
+      "gp_margin_pct": 63.6
+    },
+    {
+      "product_id": "P03",
+      "units": 763,
+      "revenue": 16786.0,
+      "cogs": 6104.0,
+      "gross_profit": 10682.0,
+      "name": "LED Fairy Light String",
+      "category": "Lighting",
+      "gp_margin_pct": 63.6
+    },
+    {
+      "product_id": "P04",
+      "units": 186,
+      "revenue": 14880.0,
+      "cogs": 4650.0,
+      "gross_profit": 10230.0,
+      "name": "Neon Sign Rental (custom)",
+      "category": "Lighting",
+      "gp_margin_pct": 68.8
+    },
+    {
+      "product_id": "P14",
+      "units": 493,
+      "revenue": 13804.0,
+      "cogs": 4930.0,
+      "gross_profit": 8874.0,
+      "name": "Welcome Sign Board",
+      "category": "Signage",
+      "gp_margin_pct": 64.3
+    },
+    {
+      "product_id": "P08",
+      "units": 862,
+      "revenue": 12930.0,
+      "cogs": 5172.0,
+      "gross_profit": 7758.0,
+      "name": "Chair Sash Set (10 pcs)",
+      "category": "Linens",
+      "gp_margin_pct": 60.0
+    },
+    {
+      "product_id": "P02",
+      "units": 975,
+      "revenue": 11700.0,
+      "cogs": 4387.5,
+      "gross_profit": 7312.5,
+      "name": "Foil Number Balloons",
+      "category": "Balloons",
+      "gp_margin_pct": 62.5
+    },
+    {
+      "product_id": "P07",
+      "units": 1122,
+      "revenue": 10098.0,
+      "cogs": 3927.0,
+      "gross_profit": 6171.0,
+      "name": "Table Runner (satin)",
+      "category": "Linens",
+      "gp_margin_pct": 61.1
+    },
+    {
+      "product_id": "P12",
+      "units": 550,
+      "revenue": 9900.0,
+      "cogs": 3850.0,
+      "gross_profit": 6050.0,
+      "name": "Confetti Cannon",
+      "category": "Accessories",
+      "gp_margin_pct": 61.1
+    },
+    {
+      "product_id": "P11",
+      "units": 645,
+      "revenue": 9030.0,
+      "cogs": 3225.0,
+      "gross_profit": 5805.0,
+      "name": "Candle Holder Set",
+      "category": "Accessories",
+      "gp_margin_pct": 64.3
+    },
+    {
+      "product_id": "P13",
+      "units": 223,
+      "revenue": 8920.0,
+      "cogs": 3345.0,
+      "gross_profit": 5575.0,
+      "name": "Marquee Letter Rental",
+      "category": "Signage",
+      "gp_margin_pct": 62.5
+    }
+  ],
+  "category_annual": [
+    {
+      "category": "Florals",
+      "revenue": 48825.0,
+      "units": 679,
+      "gross_profit": 30884.0,
+      "gp_margin_pct": 63.3
+    },
+    {
+      "category": "Backdrops",
+      "revenue": 43420.0,
+      "units": 703,
+      "gross_profit": 26824.0,
+      "gp_margin_pct": 61.8
+    },
+    {
+      "category": "Balloons",
+      "revenue": 34335.0,
+      "units": 1478,
+      "gross_profit": 20893.5,
+      "gp_margin_pct": 60.9
+    },
+    {
+      "category": "Lighting",
+      "revenue": 31666.0,
+      "units": 949,
+      "gross_profit": 20912.0,
+      "gp_margin_pct": 66.0
+    },
+    {
+      "category": "Services",
+      "revenue": 28750.0,
+      "units": 115,
+      "gross_profit": 19550.0,
+      "gp_margin_pct": 68.0
+    },
+    {
+      "category": "Linens",
+      "revenue": 23028.0,
+      "units": 1984,
+      "gross_profit": 13929.0,
+      "gp_margin_pct": 60.5
+    },
+    {
+      "category": "Signage",
+      "revenue": 22724.0,
+      "units": 716,
+      "gross_profit": 14449.0,
+      "gp_margin_pct": 63.6
+    },
+    {
+      "category": "Accessories",
+      "revenue": 18930.0,
+      "units": 1195,
+      "gross_profit": 11855.0,
+      "gp_margin_pct": 62.6
+    }
+  ],
+  "annual": {
+    "revenue": 251678.0,
+    "cogs": 92381.5,
+    "gross_profit": 159296.5,
+    "total_overhead": 41500.68,
+    "net_profit": 117795.82,
+    "net_margin_pct": 46.8
+  }
+}
