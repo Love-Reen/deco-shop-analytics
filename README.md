@@ -43,7 +43,7 @@ The system calculates several critical metrics to ensure strategic decision-maki
 1. Upload all files in this repository to a **GitHub repository**.
 2. Go to **Settings > Pages**.
 3. Set the source to the `main` branch and the folder to `/ (root)`.
-4. Your dashboard will be live at `https://<your-username>.github.io/<repo-name>/`.
+4. Your dashboard will be live at `<https://github.com/Love-Reen/deco-shop-analytics.git>/`.
 
 This system allows you to **explore data more intuitively**, **understand trends better**, and **easily save or share** your business analytics with anyone via a professional URL.
 # deco-shop-analytics
