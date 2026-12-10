@@ -1,6 +1,9 @@
 import json, os
+from pathlib import Path
 
-with open("/home/ubuntu/deco_shop/shop_data.json") as f:
+HERE = Path(__file__).resolve().parent  # read and write next to this script
+
+with open(HERE / "shop_data.json") as f:
     data = json.load(f)
 
 data_js = json.dumps(data)
@@ -615,8 +618,8 @@ PA.forEach((p,i)=>{{
 </html>
 """
 
-with open("/home/ubuntu/deco_shop/index.html","w") as f:
+with open(HERE / "index.html","w") as f:
     f.write(html)
 
 print("HTML built successfully!")
-print("File size:", os.path.getsize("/home/ubuntu/deco_shop/index.html"), "bytes")
+print("File size:", os.path.getsize(HERE / "index.html"), "bytes")

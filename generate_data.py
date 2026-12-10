@@ -1,6 +1,9 @@
 import json
 import random
 from datetime import date
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent  # read and write next to this script
 
 random.seed(42)
 
@@ -167,7 +170,7 @@ data = {
     },
 }
 
-with open("/home/ubuntu/deco_shop/shop_data.json", "w") as f:
+with open(HERE / "shop_data.json", "w") as f:
     json.dump(data, f, indent=2)
 
 print("Data generated successfully!")
